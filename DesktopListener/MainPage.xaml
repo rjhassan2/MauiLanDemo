@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DesktopListener.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="White">
+
+    <VerticalStackLayout Padding="40" Spacing="30">
+
+        <!-- Connection Status -->
+        <HorizontalStackLayout Spacing="12">
+            <Ellipse x:Name="StatusLight"
+                     WidthRequest="20"
+                     HeightRequest="20"
+                     Fill="Red" />
+            <Label Text="Android Connection"
+                   FontSize="18"
+                   VerticalOptions="Center"/>
+        </HorizontalStackLayout>
+
+        <!-- Last Received Number -->
+        <Label Text="Latest Number"
+               FontSize="18"/>
+        <Label x:Name="NumberLabel"
+               FontSize="48"
+               FontAttributes="Bold"
+               Text="------"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
